@@ -1,0 +1,1 @@
+var e=`[role="dialog"], [role="alertdialog"]`,t=!1;function n(n=()=>window.location.reload()){if(!document.querySelector(e))return n();if(t)return;t=!0;let r=new MutationObserver(()=>{document.querySelector(e)||(r.disconnect(),t=!1,n())});r.observe(document.body,{childList:!0})}export{n as t};
