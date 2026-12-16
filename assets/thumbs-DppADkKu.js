@@ -1,0 +1,1 @@
+var e=/^(?:\.\/)?((?:decks|spines)\/[^?#]+\.(?:jpe?g|png|webp))(\?[^#]*)?$/i;function t(t){let n=e.exec(t);if(!n)return null;let[,r,i=``]=n,a=e=>`thumbs/${e}/${r}.webp${i}`;return{src:a(240),srcSet:`${a(240)} 240w, ${a(480)} 480w`}}export{t};
